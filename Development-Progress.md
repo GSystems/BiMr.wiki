@@ -1,6 +1,4 @@
-# Bird Migration Tool
-
-Development Progress
+# Bird Migration Map
 
 * Creating the architecture of the project (done) - Iulian Gîlcă
 * Extracting tweets from the Twitter API (done) and process them - Iulian Gîlcă
